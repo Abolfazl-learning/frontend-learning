@@ -1,0 +1,23 @@
+h2 {
+  color: gold;
+  background-color: darkgray;
+  padding: 8px;
+  text-align: center;
+}
+h2.title {
+  color: wheat;
+  background-color: darkcyan;
+}
+.title-hammy {
+  color: black;
+  background-color: steelblue;
+  font-size: 25px;
+}
+.heading.title {
+  color: darkmagenta;
+  background-color: violet;
+}
+ul .title {
+  color: deepskyblue;
+  background-color: darkslategray;
+}
