@@ -39,7 +39,7 @@ I use this repository to save my exercises, practice projects, and notes while l
 
 - [x] Create GitHub repository
 - [x] Create learning folders
-- [ ] Complete HTML basics
+- [x] Complete HTML basics
 - [ ] Complete CSS basics
 - [ ] Learn Flexbox and Grid
 - [ ] Build responsive websites
