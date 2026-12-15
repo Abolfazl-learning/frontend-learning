@@ -1,0 +1,14 @@
+/* Selector Like h2 Tag */
+/* Decleration Block Like {  } */
+/* Property Like Color and Background-Color*/
+/* Value Like Anything We Type Front Property*/
+
+h2,
+p {
+  color: rgb(185, 148, 100);
+  background-color: rgb(233, 233, 233);
+}
+h1 {
+  color: rgb(185, 148, 100);
+  /* background-color: rgb(233, 233, 233); */
+}
