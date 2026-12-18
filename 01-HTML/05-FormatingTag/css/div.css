@@ -1,0 +1,11 @@
+html {
+  background-color: black;
+  opacity: 86%;
+}
+.container {
+    font-size: 30px;
+    color: bisque;
+}
+.container p{
+    background-color: tomato;
+}
