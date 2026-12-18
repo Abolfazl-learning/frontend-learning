@@ -1,0 +1,27 @@
+html {
+    scroll-behavior: smooth;
+}
+.heading {
+  border: 2px dotted gray;
+  padding: 10px;
+  font-size: 30px;
+}
+
+#sub-heading {
+  color: tomato;
+  font-size: 20px;
+  background-color: black;
+}
+
+.p-tag {
+  font-size: 30px;
+}
+
+.btt {
+  display: block;
+  margin-bottom: 200px;
+  background-color: gray;
+  padding: 10px;
+}
+
+/* عنصر های inline level به خودشون margin نمیگیرند یا باید block level بشن یا باید از padding استفاده کرد  */
