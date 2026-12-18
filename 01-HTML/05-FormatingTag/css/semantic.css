@@ -1,0 +1,27 @@
+* {
+  margin: 0%;
+}
+
+html {
+  background-color: black;
+  opacity: 86%;
+}
+
+.header {
+  color: black;
+  background-color: gainsboro;
+  padding: 12px;
+}
+
+.header .logo {
+  display: inline;
+  margin-right: 100px;
+}
+
+.header .navbar {
+  display: inline;
+}
+
+.header .navbar .header-link {
+  margin-right: 15px;
+}
