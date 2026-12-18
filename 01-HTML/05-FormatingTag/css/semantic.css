@@ -1,10 +1,18 @@
 * {
-  margin: 0%;
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
 }
 
 html {
   background-color: black;
   opacity: 86%;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh; /* ارتفاع کل صفحه را حداقل به اندازه مانیتور می‌گیرد */
 }
 
 .header {
@@ -24,4 +32,38 @@ html {
 
 .header .navbar .header-link {
   margin-right: 15px;
+  text-decoration: none;
+  color: #233652;
+  transition: color 0.3s ease;
+  background-color: transparent;
+  border-radius: 12px;
+  padding: 6px 14px;
+}
+
+.header .navbar .header-link:hover {
+  color: #15803d;
+  background-color: rgba(9, 90, 39, 0.274);
+}
+main {
+    flex: 1;
+}
+.container {
+  color: wheat;
+  margin: 30px;
+}
+
+.container .section {
+  margin-bottom: 20px;
+}
+
+.aside {
+  /* float: right; */
+  width: 20%;
+}
+
+.footer {
+  background-color: gainsboro;
+  padding: 12px;
+  text-align: center;
+  color: black;
 }
