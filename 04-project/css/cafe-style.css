@@ -1,0 +1,162 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  direction: rtl;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: vazir;
+  background: darkslateblue;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh; /* حداقل ارتفاع به اندازه کل صفحه نمایش */
+}
+
+ul {
+  list-style-type: none;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+img {
+  width: 100%;
+}
+
+/* ***** Header Styles ***** */
+
+#header {
+  background: white;
+  border-radius: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 20px;
+  padding: 5px 25px;
+}
+
+/* logo */
+
+#header .logo-link {
+  line-height: 0;
+}
+
+#header .logo-link .logo-img {
+  width: 60px;
+}
+
+/* Header List */
+
+#header .navbar-list {
+  display: flex;
+  gap: 22px;
+}
+
+/* Contact */
+
+#header .header-contact-link {
+  background: darkslateblue;
+  color: white;
+  padding: 5px 10px;
+  border-radius: 10px;
+}
+
+#header .header-contact-link .contact-icon {
+  margin-right: 5px;
+}
+
+/* Main */
+main {
+    flex: 1;
+}
+/* products list */
+
+.menu-list {
+  display: flex;
+  justify-content: space-around;
+  gap: 20px;
+  margin: 250px 40px;
+}
+
+.menu-list .menu-item {
+  background: #ffffff2c;
+  border-radius: 20px;
+  width: 29%;
+  color: white;
+  padding: 20px;
+}
+
+.menu-list .menu-item .menu-img {
+  width: 200px;
+  height: 200px;
+  object-fit: contain;
+  display: block;
+  margin: 0 auto;
+}
+
+.menu-list .menu-item .menu-title {
+  border-top: 1px solid white;
+  padding-top: 15px;
+  margin-bottom: 10px;
+}
+
+/* Menu bottom info */
+
+.menu-list .menu-item .menu-info {
+    display: flex;
+    justify-content: space-between;
+}
+
+.menu-list .menu-item .menu-info .order-link {
+    background: white;
+    color: black;
+    padding: 5px 10px;
+    border-radius: 10px;
+}
+
+/* Footer Styles */
+
+#footer {
+    background: white;
+    padding: 20px;
+    padding-top: 40px;
+}
+
+#footer .footer-info-box {
+    display: flex;
+    gap: 80px;
+    align-items: center;
+}
+
+#footer .footer-info-box .footer-section{
+    width: 50%;
+}
+
+#footer .footer-info-box .footer-section .footer-title {
+    margin-bottom: 10px;
+}
+
+#footer .footer-info-box .footer-section .footer-text {
+    line-height: 30px;
+}
+
+#footer .footer-info-box .footer-section .footer-link {
+    margin-bottom: 10px;
+}
+
+#footer .footer-copyright{
+    text-align: center;
+    margin-top: 35px ;
+}
+#footer .footer-go-top-link {
+    background: darkslateblue;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 10px;
+}
