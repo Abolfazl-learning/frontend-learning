@@ -1,0 +1,56 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  background-color: hsl(212, 45%, 89%);
+}
+/* Flex */
+
+body {
+  min-height: 100vh;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Card Style */
+
+.scan-info {
+  width: 320px;
+  max-width: calc(100% - 32px);
+  background-color: white;
+  text-align: center;
+  padding: 18px;
+  border-radius: 10px;
+}
+
+/* images */
+
+.scan-info .qr-img {
+  width: 100%;
+  border-radius: 20px;
+}
+
+/* Font */
+.scan-info {
+  font-family: "Outfit", sans-serif;
+  font-size: 15px;
+}
+
+.scan-info h2 {
+  line-height: 1.3;
+  color: hsl(218, 44%, 22%);
+  font-weight: 700;
+  margin-top: 20px;
+}
+
+.scan-info p {
+  line-height: 1.4;
+  color: hsl(216, 15%, 48%);
+  font-weight: 400;
+  margin-top: 20px;
+}
