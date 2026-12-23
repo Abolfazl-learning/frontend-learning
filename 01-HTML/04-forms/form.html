@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Forms | Collect User Data</title>
+    <link rel="stylesheet" href="./css/style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+      integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <!-- *** Form Tag *** -->
+    <form action="#">
+      <div>
+        <label for="username">NickName :</label>
+        <input
+          type="text"
+          name="fullName"
+          id="username"
+          maxlength="30"
+          required
+        />
+      </div>
+      <br />
+      <div>
+        <label for="password">password :</label>
+        <input type="password" name="password" id="password" required />
+      </div>
+      <br />
+      <div>
+        <label for="email">Email :</label>
+        <input type="email" name="email" id="email" maxlength="40" required />
+      </div>
+      <br />
+      <!-- Submit -->
+      <input type="submit" value="login" />
+      <input type="reset" value="reset" />
+      <!-- Button Tag -->
+      <!-- Better than input for button  -->
+      <button type="submit">Login <i class="fa fa-heart"></i></button>
+    </form>
+  </body>
+</html>
