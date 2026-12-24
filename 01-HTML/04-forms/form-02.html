@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Form Inputs - part 01</title>
+    <linkocument
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+      integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <form action="#" method="post">
+      <div>
+        <!-- Input type="tel= -->
+        <!-- Pattern Attribute -->
+        <label for="phone">phonenumber : </label>
+        <input type="tel" name="phoneNumber" id="phone" pattern="\d{11}" />
+      </div>
+      <br />
+      <div>
+        <!-- Step یعنی به تعداد مقداری که بهش میدیم به همون تعداد هعی عددمون افزایش پیدا میکنه  -->
+        <label for="age">Age :</label>
+        <input type="number" name="age" id="age" min="10" max="100" step="1" />
+      </div>
+      <div>
+        <!-- این برای سرعت ویدیو -->
+        <label for="speed">Speed</label>
+        <input type="range" name="speed" id="speed" min="0.5" max="5" value="1" step="0.5" />
+      </div>
+      <div>
+        <!-- این کار برای کم زیاد کردن صدا معمولا کارآمد هست -->
+        <label for="volume">Volume</label>
+        <input type="range" name="volume" id="volume" value="50" step="speed" />
+      </div>
+      <br />
+      <button type="submit">Login</button>
+    </form>
+  </body>
+</html>
