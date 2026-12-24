@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Form Input - part 02</title>
+  </head>
+
+  <body>
+    <form action="#" method="post">
+      <div>
+        <!-- checkbox & radio -->
+        <label for="name">Name :</label>
+        <input type="text" name="name" id="name" />
+      </div>
+      <br />
+      <br />
+      <div>
+        <!-- checkbox -->
+        <h3>Which Language Do You Learn?</h3>
+        <label for="htmlCss">
+          <input type="checkbox" name="htmlCss" id="htmlCss" />
+          Html & Css
+        </label>
+        <br />
+        <label for="js">
+          <input type="checkbox" name="js" id="js" />
+          JavaScript
+        </label>
+        <br />
+        <label for="py">
+          <input type="checkbox" name="py" id="py" />
+          Python
+        </label>
+        <!-- radio بیشتر برای اینکه کاربر یکیش رو انتخاب کنه و در یه همچین شرایطی باید نیم هر چنتا اینپوت داریم یکی باشد -->
+        <br />
+        <br />
+        <label for="Men">
+          <input type="radio" name="Gender" id="Men" checked />
+          Men
+        </label>
+        <br />
+        <label for="women">
+          <input type="radio" name="Gender" id="women" />
+          women
+        </label>
+      </div>
+      <br />
+      <br />
+      <!-- Choos File  -->
+      <!-- میتونیم با اتریبیوت Accept محدود کنیم که فقط چه فایل هایی رو بتونه آپلود کنه -->
+      <!-- اگه هم موقعیت جوری بود که باید چنتا عکس انتخاب کنیم باید اتریبیوت multiple بزاریم-->
+
+      <lable for="profile">Enter You'r Profile Image</lable>
+      <input type="file" name="profile" id="profile" accept="images/*" multiple />
+      <br />
+      <br />
+      <!-- Input Color -->
+
+      <input type="color" name="color" id="color" />
+      <br />
+      <br />
+      <!-- Input Hidden -->
+
+      <input type="hidden" name="token" value="Abolfazl-shahriari">
+      <br />
+      <br />
+      <button type="submit">Submit</button>
+    </form>
+  </body>
+</html>
