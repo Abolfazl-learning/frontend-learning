@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Form 04 - Textarea and Selecct</title>
+    <!-- Style in Html -->
+    <style>
+      .textarea-label {
+        display: block;
+        margin-bottom: 5px;
+      }
+      .comment-box {
+        width: 50%;
+        height: 50px;
+        resize: none;
+        border-radius: 5px;
+      }
+      .button {
+        display: block;
+        margin-top: 10px;
+      }
+      .select {
+        border-radius: 5px;
+        padding: 5px;
+      }
+    </style>
+  </head>
+  <body>
+    <form action="#">
+      <!-- اینپوت تکست برای زمانی که میخوایم اطلاعات کوتاهی بگیریم  -->
+      <!-- <input type="text" name="" id=""> -->
+      <!-- تکست اریا برای زمانی که میخوایم اطلاعاتی بیشتری بگیریم مثل بخش نظرات کاربران  -->
+      <label for="comment" class="textarea-label">Drop your comment</label>
+      <!-- اتریبیوت clos برای اینکه به تکست اریا یه عرضی بدیم -->
+      <!--rows هم برای ارتفاع هست -->
+      <textarea name="comment" id="comment" class="comment-box" maxlength="100"></textarea>
+
+      <!-- select -->
+       <!-- <label for="languages" class="textarea-label">Select Languages</label> -->
+       <select name="Languages" class="select" >
+        <option value="" selected disabled>Selec Languages</option>
+        <option value="html-css">Html & Css</option>
+        <option value="javascript">Javascript</option>
+        <option value="python">Python</option>
+        <option value="django">Django</option>
+       </select>
+      <button type="submit" class="button">Submit</button>
+    </form>
+  </body>
+</html>
