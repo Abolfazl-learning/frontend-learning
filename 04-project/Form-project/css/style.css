@@ -1,0 +1,110 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #3f37ce40;
+  font-family: "Outfit", sans-serif;
+  display: flex;
+  justify-content: center; /* وسط‌چین کردن افقی */
+  align-items: center; /* وسط‌چین کردن عمودی */
+  min-height: 100vh; /* تنظیم حداقل ارتفاع کل صفحه */
+  padding: 20px;
+}
+
+input,
+textarea,
+select,
+button {
+  font-family: inherit;
+  font-size: 16px;
+}
+
+/* Start Form Styles */
+
+#form-container {
+  background: #ffffff;
+  width: 500px;
+  margin: 20px auto;
+  border-radius: 16px;
+  padding: 20px 28px;
+  box-shadow: 0 12px 24px #00000014;
+}
+
+/* Title */
+
+#form-container .form-title {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+/* All label */
+
+#form-container label {
+  display: block;
+  margin-bottom: 6px;
+}
+
+/* input styles */
+#form-container .input-box {
+  width: 100%;
+  padding: 10px 10px;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+  margin-bottom: 16px;
+  outline: none;
+  transition:
+    border-color 0.25s ease,
+    box-shadow 0.25s ease;
+}
+#form-container .textarea-box {
+  resize: none;
+}
+
+/* sudo class */
+
+#form-container .input-box:focus {
+  border-color: #6366f1;
+  box-shadow: 0 0 0 3px #6366f126; /* یک هاله ملایم و حرفه‌ای دور کادر */
+}
+
+/* change placeholder inputs */
+/* sudo element */
+
+#form-container .input-box::placeholder {
+  color: #a2a2a2;
+}
+
+/* Radio button styles */
+
+#form-container .radio-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+#form-container .radio-group label {
+  color: #4b5563;
+  cursor: pointer;
+  margin-bottom: 20px;
+}
+
+/* Register button styles */
+
+#form-container .register-btn {
+  background: #6366f1;
+  color: #ffffff;
+  width: 100%;
+  padding: 12px;
+  border-radius: 12px;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+#form-container .register-btn:hover {
+  background: #4f46e5;
+}

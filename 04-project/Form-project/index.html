@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0"
+    />
+    <title>Form Practice</title>
+    <link rel="icon" href="images/monitor.png" type="image/png" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div id="form-container">
+      <h2 class="form-title">signup form</h2>
+      <form action="#">
+        <!-- FULLNAME -->
+        <label for="fullName">Full Name</label>
+        <input
+          type="text"
+          name="fullName"
+          id="fullName"
+          class="input-box"
+          placeholder="e.g Abolfazl shahriari"
+        />
+
+        <!-- EMAIL -->
+        <label for="email">Email Address</label>
+        <input
+          type="email"
+          name="email"
+          id="email"
+          class="input-box"
+          placeholder="you@example.com"
+        />
+
+        <!-- PASSWORD -->
+        <label for="password">Password</label>
+        <input
+          type="password"
+          name="email"
+          id="password"
+          class="input-box"
+          placeholder="Choose a strong password"
+        />
+
+        <!-- BIO -->
+        <label for="bio">Short bio</label>
+        <textarea
+          name="bio"
+          id="bio"
+          class="input-box textarea-box"
+          placeholder="Tell us a bit About yoursellf..."
+          rows="3"
+        ></textarea>
+
+        <!-- COUNTRY -->
+        <label for="country">Country</label>
+        <select name="country" id="country" class="input-box">
+          <option value="" disabled selected>
+            Select your country
+          </option>
+          <option value="iran">Iran</option>
+          <option value="afqhanistan">Afghanistan</option>
+          <option value="usa">USA</option>
+          <option value="germany">Germany</option>
+        </select>
+
+        <!-- GENDER -->
+        <label for="">Gender</label>
+        <div  class="radio-group">
+          <label>
+            <input
+              type="radio"
+              name="gender"
+              value="male"
+            />Male</label
+          >
+          <label
+            ><input
+              type="radio"
+              name="gender"
+              value="female"
+            />Femail</label
+          >
+          <label
+            ><input
+              type="radio"
+              name="gender"
+              value="other"
+            />Other</label
+          >
+        </div>
+
+        <button type="submit" class="register-btn">Register</button>
+      </form>
+    </div>
+  </body>
+</html>
