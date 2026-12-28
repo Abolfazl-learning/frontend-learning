@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0"
+    />
+    <title>Form Practice - part 02</title>
+    <link rel="stylesheet" href="./css/style-01.css" />
+    <link rel="icon" href="images/monitor.png" type="image/png" />
+  </head>
+  <body>
+    <!-- div -->
+    <div id="form-container">
+      <h2 class="title">Create Your Profile</h2>
+      <!-- start form -->
+      <form action="#">
+        <!-- fieldset 01 -->
+        <fieldset class="fieldset-class">
+          <legend class="legend-class">Basic Info</legend>
+
+          <!-- Label 01 -->
+          <label for="userName">Username</label>
+          <input
+            type="text"
+            name="userName"
+            id="userName"
+            placeholder="e.g. Abolfazl shahriari"
+            class="input-box"
+          />
+
+          <!-- Label 02 -->
+          <label for="profilePic">Profile Picture</label>
+          <input
+            type="file"
+            name="profilePic"
+            id="profilePic"
+            accept="image/*"
+            class="input-box"
+          />
+        </fieldset>
+
+        <!-- fieldset 02 -->
+        <fieldset class="fieldset-class">
+          <legend class="legend-class">Preferences</legend>
+
+          <!-- Label 03 -->
+          <label for="skill">HTML CSS Skill Level</label>
+          <input
+            type="range"
+            name="skill"
+            id="skill"
+            value="50"
+            step="10"
+            min="0"
+            max="100"
+            class="input-box"
+          />
+
+          <!-- Label 04 -->
+          <label for="bio">About You</label>
+          <textarea
+            name="bio"
+            id="bio"
+            rows="3"
+            placeholder="write a short bio . . . "
+            class="input-box"
+          ></textarea>
+        </fieldset>
+
+        <!-- fieldset 03 -->
+        <fieldset class="fieldset-class">
+          <legend class="legend-class">Notifications</legend>
+          <div class="checkbox-group">
+            <input type="checkbox" name="email" id="email" />
+            <label for="email">Receive email update</label>
+          </div>
+          <div class="checkbox-group">
+            <input type="checkbox" name="subscribe" id="subscribe" />
+            <label for="subscribe">Subscribe to newsletter</label>
+          </div>
+        </fieldset>
+
+        <button type="submit" class="btn-box">Save Profile</button>
+      </form>
+    </div>
+  </body>
+</html>

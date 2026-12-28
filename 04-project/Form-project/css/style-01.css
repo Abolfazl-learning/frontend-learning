@@ -1,0 +1,189 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Outfit", sans-serif;
+  font-size: 16px;
+  background: #f8fafc;
+  color: #1e293b;
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+input,
+button,
+legend,
+textarea {
+  font-family: inherit;
+  font-size: 15px;
+}
+
+/* Form Container */
+#form-container {
+  background: #ffffff;
+  width: 100%;
+  max-width: 500px; /* ریسپانسیو برای موبایل */
+  padding: 32px;
+  box-shadow:
+    0 20px 25px -5px rgba(0, 0, 0, 0.05),
+    0 8px 10px -6px rgba(0, 0, 0, 0.01);
+  border-radius: 20px;
+  border: 1px solid #f1f5f9;
+}
+
+#form-container .title {
+  text-align: center;
+  margin-bottom: 28px;
+  font-size: 24px;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+/* Fieldset & Legend */
+#form-container .fieldset-class {
+  width: 100%;
+  margin-bottom: 22px;
+  padding: 18px 20px;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+}
+
+#form-container .legend-class {
+  color: #4f46e5;
+  font-weight: 600;
+  font-size: 14px;
+  padding: 0 8px;
+  letter-spacing: 0.5px;
+}
+
+/* Labels */
+#form-container label {
+  display: block;
+  margin-top: 12px;
+  margin-bottom: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #334155;
+}
+
+/* اولی بدون مارجین بالا باشد تا به لجند نچسبد */
+#form-container .fieldset-class label:first-of-type {
+  margin-top: 0;
+}
+
+/* Input & Textarea Styles */
+#form-container .input-box {
+  width: 100%;
+  padding: 10px 14px;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  background-color: #f8fafc;
+  color: #1e293b;
+  outline: none;
+  transition: all 0.2s ease;
+}
+
+#form-container .input-box::placeholder {
+  color: #94a3b8;
+}
+
+/* حالت کلیک داخل اینپوت */
+#form-container .input-box:focus {
+  background-color: #ffffff;
+  border-color: #4f46e5;
+  box-shadow: 0 0 0 4px rgba(79, 70, 229, 0.12);
+}
+
+#form-container textarea.input-box {
+  resize: vertical; /* کاربر فقط ارتفاع را بتواند تغییر دهد */
+  min-height: 80px;
+}
+
+/* Range Slider & File Input */
+#form-container input[type="range"] {
+  padding: 0;
+  border: none;
+  background: transparent;
+  box-shadow: none;
+  accent-color: #4f46e5; /* رنگ مدرن برای اسلایدر */
+  cursor: pointer;
+}
+
+#form-container input[type="file"] {
+  padding: 8px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+/* استایل دکمه انتخاب فایل */
+#form-container input[type="file"]::file-selector-button {
+  background: #eef2ff;
+  color: #4f46e5;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-weight: 600;
+  margin-right: 12px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+#form-container input[type="file"]::file-selector-button:hover {
+  background: #e0e7ff;
+}
+
+/* Checkbox Group */
+.checkbox-group {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.checkbox-group:first-of-type {
+  margin-top: 0;
+}
+
+.checkbox-group input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  accent-color: #4f46e5;
+  cursor: pointer;
+}
+
+#form-container .checkbox-group label {
+  margin: 0;
+  cursor: pointer;
+  user-select: none;
+}
+
+/* Submit Button */
+#form-container .btn-box {
+  background: #4f46e5;
+  color: #ffffff;
+  width: 100%;
+  padding: 13px;
+  font-weight: 600;
+  font-size: 16px;
+  border: none;
+  cursor: pointer;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(79, 70, 229, 0.25);
+  transition: all 0.2s ease;
+}
+
+#form-container .btn-box:hover {
+  background: #4338ca;
+  transform: translateY(-1px); /* کمی بالا آمدن هنگام هاور */
+  box-shadow: 0 6px 16px rgba(79, 70, 229, 0.35);
+}
+
+#form-container .btn-box:active {
+  transform: translateY(0);
+}
