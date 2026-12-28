@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0"
+    />
+    <link rel="stylesheet" href="./css/style-02.css">
+    <link rel="icon" href="./images/monitor.png" type="image/png">
+    <title>Form Practice 03</title>
+  </head>
+  <body>
+    <body>
+      <!-- Div 01 -->
+      <div id="form-container">
+        <!-- Title -->
+        <h2 class="form-title">Stay in the Loop</h2>
+        <p class="form-subtitle">Join our weekly tech newsletter</p>
+
+        <!-- Start Form -->
+        <form action="#">
+          <!-- Group 01 -->
+          <div class="form-group">
+            <label for="fullName">Full Name</label>
+            <input
+              type="text"
+              name="fullName"
+              id="fullName"
+              class="form-control"
+              placeholder="e.g. Hani Jenkins"
+            />
+          </div>
+
+          <!-- Group 02 -->
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input
+              type="email"
+              name="email"
+              id="email"
+              class="form-control"
+              placeholder="hani@example.com"
+            />
+          </div>
+
+          <!-- Group 03 -->
+          <div class="form-group">
+            <label for="topic">Topic of Interest</label>
+            <select name="topic" id="topic" class="form-control">
+              <option value="WebDevelopment">Web Development</option>
+              <option value="FullStack">Full Stack</option>
+              <option value="UIUX">UI/UX Design</option>
+            </select>
+          </div>
+
+          <!-- Checkboxes Row -->
+          <div class="checkbox-row">
+            <div class="checkbox-item">
+              <input
+                type="checkbox"
+                name="weeklydigest"
+                id="weeklydigest"
+                checked
+              />
+              <label for="weeklydigest">Weekly digest</label>
+            </div>
+
+            <div class="checkbox-item">
+              <input
+                type="checkbox"
+                name="productupdates"
+                id="productupdates"
+              />
+              <label for="productupdates">Product updates</label>
+            </div>
+          </div>
+
+          <!-- Button -->
+          <button type="submit" class="sub-btn">Subscribe Now</button>
+        </form>
+      </div>
+    </body>
+  </body>
+</html>
